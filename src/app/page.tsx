@@ -3,13 +3,13 @@ import type {Metadata} from 'next';
 import styles from './styles/style.module.css';
 
 export const metadata: Metadata = {
-  title: 'Ogni App',
+  title: 'Ogni CRM',
   description: '',
   openGraph: {
-    title: 'Ogni App',
+    title: 'Ogni CRM',
     description: '',
     url: 'exampledomen.com',
-    siteName: 'Ogni App',
+    siteName: 'Ogni CRM',
     images: [
       {
         url: '/',
